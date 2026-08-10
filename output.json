@@ -1,0 +1,1081 @@
+[
+  {
+    "log": {
+      "id": 2384218472,
+      "date": "2026-08-03",
+      "driver_signed_at": "2026-08-04T10:45:10Z",
+      "driver_signature_url": "https://keep-truckin-production.s3.amazonaws.com/uploads/log/driver_signature_upload/2384218472/23f6bcac-2fd5-43dc-a9ee-b7caf6307c07.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5S2T6Q3NGMYFIEXV%2F20260804%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260804T175819Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=b3483f91d04b10689fe0026ddf34fdc0222639a57a43f95e92d19dd552406931",
+      "time_zone": "Central Time (US & Canada)",
+      "cycle": "70_8_2020",
+      "driver_first_name": "RORDEN",
+      "driver_last_name": "RODERICK ALAN",
+      "carrier_name": "VANNER INC",
+      "carrier_street": "1802 North Division Street Suite 304",
+      "carrier_city": "Morris",
+      "carrier_state": "IL",
+      "carrier_zip": "60450",
+      "terminal_street": "",
+      "terminal_city": "",
+      "terminal_state": "",
+      "terminal_zip": "",
+      "notes": null,
+      "driver_company_id": "",
+      "origin": null,
+      "destination": null,
+      "exception_24_hour_restart": false,
+      "exception_8_hour_break": false,
+      "exception_wait_time": false,
+      "exception_short_haul": false,
+      "short_haul": false,
+      "exception_adverse_driving": true,
+      "adverse_driving": false,
+      "eld_mode": "logs",
+      "co_driver_full_names": [],
+      "trailer_numbers": "2437913PLA ",
+      "vehicle_numbers": "9401",
+      "driver": {
+        "id": 17834260,
+        "first_name": "RORDEN",
+        "last_name": "RODERICK ALAN",
+        "username": "rorden94",
+        "email": null,
+        "driver_company_id": "",
+        "status": "active",
+        "role": "driver"
+      },
+      "vehicles": [
+        {
+          "vehicle": {
+            "id": 2031608,
+            "number": "9401",
+            "year": "2026",
+            "make": "FREIGHTLINER",
+            "model": "Cascadia",
+            "vin": "3AKJHHDR8TSWR9401",
+            "metric_units": false
+          }
+        }
+      ],
+      "co_drivers": [],
+      "remarks": [],
+      "cycle_restarts": [
+        {
+          "cycle_restart": {
+            "id": 194264717,
+            "start_time": "2026-08-02T00:30:20Z",
+            "end_time": "2026-08-03T10:30:20Z",
+            "type": "34_hour",
+            "name": "34 Hour"
+          }
+        }
+      ],
+      "inspection_reports": [
+        {
+          "inspection_report": {
+            "date": "2026-08-03",
+            "time": "2026-08-04T00:10:04Z",
+            "odometer": 70656,
+            "carrier_name": "VANNER INC",
+            "vehicle_number": "9401",
+            "location": "6106, Speedway Dr, Seville, OH, US, 44273",
+            "status": "acceptable",
+            "mechanic_signed_at": null,
+            "driver_signed_at": "2026-08-04T00:11:27Z",
+            "reviewer_signed_at": null,
+            "inspection_type": "post_trip",
+            "entries": [],
+            "declaration": "I declare that this vehicle has been inspected in accordance with the applicable requirements.",
+            "inspection_duration": 83,
+            "defects": [
+              {
+                "defect": {
+                  "id": 5444709150,
+                  "category": "Air Compressor",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709151,
+                  "category": "Air Lines",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709152,
+                  "category": "Battery",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709153,
+                  "category": "Body",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709154,
+                  "category": "Cleanliness of Interior",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709155,
+                  "category": "Clutch",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709156,
+                  "category": "Condition of Floor",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709157,
+                  "category": "Coupling devices",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709158,
+                  "category": "Directional Lights",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709159,
+                  "category": "Drive line",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709160,
+                  "category": "Driver's Seat and Belt",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709161,
+                  "category": "Exhaust",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709162,
+                  "category": "Fifth wheel",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709163,
+                  "category": "Fire Extinguisher",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709164,
+                  "category": "Frame & Assembly",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709165,
+                  "category": "Fuel Tanks",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709166,
+                  "category": "Gauges & Warning Lights",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709167,
+                  "category": "Headlights",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709168,
+                  "category": "Horn",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709169,
+                  "category": "Mirrors",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709171,
+                  "category": "Muffler",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709172,
+                  "category": "Parking Brakes",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709174,
+                  "category": "Reflectors",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709175,
+                  "category": "Safety Equipment",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709177,
+                  "category": "Service Brakes",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709179,
+                  "category": "Service Door",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709181,
+                  "category": "Suspension System",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709183,
+                  "category": "Switches",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709185,
+                  "category": "Tail Lights",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709186,
+                  "category": "Tail Pipe",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709188,
+                  "category": "Tire chains",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709190,
+                  "category": "Tires",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709192,
+                  "category": "Trip recorders",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709194,
+                  "category": "Turn Indicators",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709195,
+                  "category": "Wheels & Rims",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709198,
+                  "category": "Windows",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709199,
+                  "category": "Windshield",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444709201,
+                  "category": "Wipers & Washers",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "tractor"
+                }
+              }
+            ],
+            "vehicle": {
+              "id": 2031608,
+              "number": "9401",
+              "year": "2026",
+              "make": "FREIGHTLINER",
+              "model": "Cascadia",
+              "vin": "3AKJHHDR8TSWR9401",
+              "metric_units": false
+            },
+            "mechanic": null,
+            "driver": {
+              "id": 17834260,
+              "first_name": "RORDEN",
+              "last_name": "RODERICK ALAN",
+              "username": "rorden94",
+              "email": null,
+              "driver_company_id": "",
+              "status": "active",
+              "role": "driver"
+            },
+            "reviewer": null,
+            "id": 10938358712,
+            "city": null,
+            "state": null,
+            "driver_signature_url": "https://keep-truckin-production.s3.amazonaws.com/uploads/document/doc_upload/1044178584/driver_signature.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5S2T6Q3NGMYFIEXV%2F20260804%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260804T175819Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=4a46155743aa3e155de5e8d32c63e5feee954ae3c66a2e380c1f362441a7ccae",
+            "mechanic_signature_url": null,
+            "reviewer_signature_url": null,
+            "trailer_nums": []
+          }
+        },
+        {
+          "inspection_report": {
+            "date": "2026-08-03",
+            "time": "2026-08-04T00:20:02Z",
+            "odometer": null,
+            "carrier_name": "VANNER INC",
+            "vehicle_number": "9401",
+            "location": "6106, Speedway Dr, Seville, OH, US, 44273",
+            "status": "acceptable",
+            "mechanic_signed_at": null,
+            "driver_signed_at": "2026-08-04T00:20:09Z",
+            "reviewer_signed_at": null,
+            "inspection_type": "post_trip",
+            "entries": [],
+            "declaration": "I declare that this asset has been inspected in accordance with the applicable requirements.",
+            "inspection_duration": 8,
+            "defects": [],
+            "vehicle": {
+              "id": 2031608,
+              "number": "9401",
+              "year": "2026",
+              "make": "FREIGHTLINER",
+              "model": "Cascadia",
+              "vin": "3AKJHHDR8TSWR9401",
+              "metric_units": false
+            },
+            "mechanic": null,
+            "driver": {
+              "id": 17834260,
+              "first_name": "RORDEN",
+              "last_name": "RODERICK ALAN",
+              "username": "rorden94",
+              "email": null,
+              "driver_company_id": "",
+              "status": "active",
+              "role": "driver"
+            },
+            "reviewer": null,
+            "id": 10938362053,
+            "city": null,
+            "state": null,
+            "driver_signature_url": "https://keep-truckin-production.s3.amazonaws.com/uploads/document/doc_upload/1044182643/driver_signature.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5S2T6Q3NGMYFIEXV%2F20260804%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260804T175819Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=39b2fa0ad2310d377b505cca31f1a8a1451e220caf249a4689f6c035841d68e4",
+            "mechanic_signature_url": null,
+            "reviewer_signature_url": null,
+            "trailer_nums": [
+              "2437913PLA"
+            ]
+          }
+        },
+        {
+          "inspection_report": {
+            "date": "2026-08-03",
+            "time": "2026-08-04T00:41:36Z",
+            "odometer": null,
+            "carrier_name": "VANNER INC",
+            "vehicle_number": "9401",
+            "location": "6106, Speedway Dr, Seville, OH, US, 44273",
+            "status": "open",
+            "mechanic_signed_at": null,
+            "driver_signed_at": "2026-08-04T00:44:55Z",
+            "reviewer_signed_at": null,
+            "inspection_type": "post_trip",
+            "entries": [],
+            "declaration": "I declare that this asset has been inspected in accordance with the applicable requirements.",
+            "inspection_duration": 191,
+            "defects": [
+              {
+                "defect": {
+                  "id": 5444874015,
+                  "category": "Brake Connections",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874021,
+                  "category": "Brakes",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874023,
+                  "category": "Coupling Devices",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874026,
+                  "category": "Coupling Pin",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874029,
+                  "category": "Doors",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874032,
+                  "category": "Hitch",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874035,
+                  "category": "Landing Gear",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874038,
+                  "category": "Lights",
+                  "notes": "left hand rear turn indicator and four way flashers not operating correctly ",
+                  "type": "unknown",
+                  "picture_url": "https://keep-truckin-production.s3.amazonaws.com/uploads/document/doc_upload/1044193880/596fa9c2-3fb2-4d16-b54d-ef7ec9518b7e.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIA5S2T6Q3NLURYFI4B%2F20260804%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260804T175819Z&X-Amz-Expires=900&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEEoaCXVzLWVhc3QtMSJGMEQCIGcCIW54MKxGZQ%2F9%2BTEW8X%2F8HsnEO%2Bm9eAj1%2FiC6BUSMAiASCajPf%2BNisUi0OBzv5pqSwRls09C8O7ANw1a5OYiocSqMBQgTEAAaDDkzMzc5NDU4MDE4NiIMS2zwfeplUJyxRpleKukEARcjlw58AcaveoonFdVkMK1de0JiPTjixaPhsBY2bVurLmA9N%2F0%2BipkHrHqh4X8SMM4eF0t8kqtAz%2BiPRbz1l%2B9BoQHD%2B0JenJ85UUOv8Am3fsWM0KcIJ7zY3i82oEJ4WhIeMbA%2ByRt8Gika2APJ6vUZ%2FrcSRr%2F0G4I0jgFUXvqOA2xdrgaL9P3VoukicQSnTnrLK0uWWDT0iqYYS%2BeBQR6CD1po8Zp7W3oNcnvt8hL1Mzw7IWqJ%2FvlviFi8J9KR9Xhuen6mZY1R17UthJYoL6KvvmeU8cf1z%2Bd7mol%2FRJssLKNM%2FeduLNC3qslNECjbu9DOcO7a%2FHQgOq%2B6OrpC2LvddRzRMs0soHLMblPbcdnpGMDZ1soZgh%2Bl%2FhuEwah0ZUoM7Yz5kfj%2BAT0NzalZCO2EddXYrDrmoZZ6R53WsQGszHQ50FGSVUrGoi1ibIB1dTh7GPWgsBrK3Sk631YBOSxu17DPVRFAlzZkMLgdOSi8Mg1d8njWW7YMpA4nbRZaTeqaiNG8TUiJlKvijmn1BbS6JFJQlKKkkJXd2DUoTUXB1xSgPeYf65cNn0ejVj5hLV9L4Kwd9iIk9b6POUi%2F3qbyZUSF97PY8l7uJIj4rgE2VjCdCn7YSuYDy%2B9o%2FiE9vCO%2FTBhvXjWU8c7PjWbrYEpu082TkNSjJDb5VTh8f3J%2BDIDy6a3l%2BQcjzvErDEuZJlwAECLlpeFMy0A3H3cFHA%2FBKDEO0hOTIzcRdKLXN9FDIySKGCJ8%2FUDF3wJrQSqUlyP5PTRyCD5dEfDKgxf10qtKsXb7tYWopKkbg0C2vEjsTh2vQISHs6kwu9DI0wY6mQHw3Aecj%2FDFjab3UExTB2FXhRVku7aeCh5bz84Zlv%2BFvcIIF30Uwkb8J0flXAvgAYmDKk3IZgEdG36vAcFYMri%2B7oSzv8Hkqz1aLmwfFWWia0CQW6Na%2B2HMJEaqPEEGhsi9IRTL1ijt3SPvyYaITzD0oxC%2FO%2FKbBGm5B484D2tR2DMmrjv2rxvqKjW2e1DRHiWdxvu4ALWHrkY%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=735c28c81da7ca65d46d77778c05d455e7ab7efb71d48098d8a5d27746730604",
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874041,
+                  "category": "Reflectors",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874044,
+                  "category": "Suspension System",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874046,
+                  "category": "Tires",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              },
+              {
+                "defect": {
+                  "id": 5444874049,
+                  "category": "Wheels & Rims",
+                  "notes": null,
+                  "type": "none",
+                  "picture_url": null,
+                  "area": "trailer"
+                }
+              }
+            ],
+            "vehicle": {
+              "id": 2031608,
+              "number": "9401",
+              "year": "2026",
+              "make": "FREIGHTLINER",
+              "model": "Cascadia",
+              "vin": "3AKJHHDR8TSWR9401",
+              "metric_units": false
+            },
+            "mechanic": null,
+            "driver": {
+              "id": 17834260,
+              "first_name": "RORDEN",
+              "last_name": "RODERICK ALAN",
+              "username": "rorden94",
+              "email": null,
+              "driver_company_id": "",
+              "status": "active",
+              "role": "driver"
+            },
+            "reviewer": null,
+            "id": 10938371339,
+            "city": null,
+            "state": null,
+            "driver_signature_url": "https://keep-truckin-production.s3.amazonaws.com/uploads/document/doc_upload/1044193878/driver_signature.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA5S2T6Q3NGMYFIEXV%2F20260804%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260804T175819Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=05f9b6ab96c50a29a4572a49d041463d956155cfb69bbf409a664a6d1aba392e",
+            "mechanic_signature_url": null,
+            "reviewer_signature_url": null,
+            "trailer_nums": [
+              "2437913PLA"
+            ]
+          }
+        }
+      ],
+      "metric_units": false,
+      "total_miles": 281,
+      "odometers": {
+        "9401": [
+          {
+            "end": 70408,
+            "start": 70374,
+            "metric_units": false
+          },
+          {
+            "end": 70408,
+            "start": 70408,
+            "metric_units": false
+          },
+          {
+            "end": 70409,
+            "start": 70409,
+            "metric_units": false
+          },
+          {
+            "end": 70426,
+            "start": 70409,
+            "metric_units": false
+          },
+          {
+            "end": 70426,
+            "start": 70426,
+            "metric_units": false
+          },
+          {
+            "end": 70453,
+            "start": 70426,
+            "metric_units": false
+          },
+          {
+            "end": 70636,
+            "start": 70453,
+            "metric_units": false
+          },
+          {
+            "end": 70656,
+            "start": 70636,
+            "metric_units": false
+          }
+        ]
+      },
+      "off_duty_duration": 0,
+      "on_duty_duration": 5003,
+      "sleeper_duration": 62777,
+      "driving_duration": 18620,
+      "waiting_duration": 0,
+      "shipping_docs": "04000000000735023",
+      "form_and_manner_errors": [],
+      "hos_violations": [],
+      "events": [
+        {
+          "event": {
+            "id": 9387132904,
+            "type": "sleeper",
+            "notes": "",
+            "location": "9.7 mi SW of Hamburg, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T05:00:00Z",
+            "end_time": "2026-08-03T10:45:23Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9389643412,
+            "type": "on_duty",
+            "notes": "Pre-Trip Inspection",
+            "location": "9.7 mi SW of Hamburg, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T10:45:23Z",
+            "end_time": "2026-08-03T11:04:31Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9389741083,
+            "type": "sleeper",
+            "notes": "",
+            "location": "9.7 mi SW of Hamburg, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T11:04:31Z",
+            "end_time": "2026-08-03T11:05:20Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9389741085,
+            "type": "driving",
+            "notes": null,
+            "location": "9.7 mi SW of Hamburg, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T11:05:20Z",
+            "end_time": "2026-08-03T11:44:26Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9389951950,
+            "type": "on_duty",
+            "notes": "delivery",
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T11:44:26Z",
+            "end_time": "2026-08-03T11:46:44Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9389964859,
+            "type": "sleeper",
+            "notes": "",
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T11:46:44Z",
+            "end_time": "2026-08-03T11:53:47Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9390008684,
+            "type": "driving",
+            "notes": null,
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T11:53:47Z",
+            "end_time": "2026-08-03T11:57:10Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9390033060,
+            "type": "on_duty",
+            "notes": "receiver check in  plant 1",
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T11:57:10Z",
+            "end_time": "2026-08-03T11:58:45Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9390039565,
+            "type": "sleeper",
+            "notes": "",
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T11:58:45Z",
+            "end_time": "2026-08-03T12:39:22Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9390317905,
+            "type": "driving",
+            "notes": null,
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T12:39:22Z",
+            "end_time": "2026-08-03T12:42:53Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9390343256,
+            "type": "sleeper",
+            "notes": "",
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T12:42:53Z",
+            "end_time": "2026-08-03T12:45:56Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9390363877,
+            "type": "driving",
+            "notes": null,
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T12:45:56Z",
+            "end_time": "2026-08-03T12:47:27Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9390379470,
+            "type": "sleeper",
+            "notes": "",
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T12:47:27Z",
+            "end_time": "2026-08-03T16:18:55Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9392102419,
+            "type": "driving",
+            "notes": null,
+            "location": "Tonawanda, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T16:18:55Z",
+            "end_time": "2026-08-03T16:49:09Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9392362175,
+            "type": "on_duty",
+            "notes": "pickup check in",
+            "location": "Cheektowaga, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T16:49:09Z",
+            "end_time": "2026-08-03T16:49:31Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9392362944,
+            "type": "sleeper",
+            "notes": "",
+            "location": "Cheektowaga, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T16:49:31Z",
+            "end_time": "2026-08-03T16:52:29Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9392388757,
+            "type": "driving",
+            "notes": null,
+            "location": "Cheektowaga, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T16:52:29Z",
+            "end_time": "2026-08-03T16:53:57Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9392402371,
+            "type": "sleeper",
+            "notes": "",
+            "location": "Cheektowaga, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T16:53:57Z",
+            "end_time": "2026-08-03T18:36:05Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9393255586,
+            "type": "driving",
+            "notes": null,
+            "location": "Cheektowaga, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T18:36:05Z",
+            "end_time": "2026-08-03T19:14:50Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9393575841,
+            "type": "sleeper",
+            "notes": "",
+            "location": "9.9 mi SW of Hamburg, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T19:14:50Z",
+            "end_time": "2026-08-03T19:40:40Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9393780431,
+            "type": "driving",
+            "notes": null,
+            "location": "9.9 mi SW of Hamburg, NY",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T19:40:40Z",
+            "end_time": "2026-08-03T22:32:07Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9394893142,
+            "type": "sleeper",
+            "notes": "",
+            "location": "4.0 mi N of Montrose-Ghent, OH",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T22:32:07Z",
+            "end_time": "2026-08-03T22:41:39Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9394939474,
+            "type": "driving",
+            "notes": null,
+            "location": "4.0 mi N of Montrose-Ghent, OH",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T22:41:39Z",
+            "end_time": "2026-08-03T23:02:34Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9395052454,
+            "type": "on_duty",
+            "notes": "Post-Trip Inspection",
+            "location": "8.4 mi SW of Medina, OH",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-03T23:02:34Z",
+            "end_time": "2026-08-04T00:02:34Z"
+          }
+        },
+        {
+          "event": {
+            "id": 9395285431,
+            "type": "sleeper",
+            "notes": "Sleeper",
+            "location": "8.4 mi SW of Medina, OH",
+            "sds_type": null,
+            "is_manual": false,
+            "start_time": "2026-08-04T00:02:34Z",
+            "end_time": "2026-08-04T05:00:00Z"
+          }
+        }
+      ],
+      "created_at": "2026-08-03T10:42:20Z",
+      "updated_at": "2026-08-04T10:45:12.811424Z"
+    }
+  }
+]
